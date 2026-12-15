@@ -1,0 +1,14 @@
+{
+  "id": "sumukhvm2002/dissertation-research-question-suite",
+  "title": "Dissertation Research Question Suite",
+  "code_file": "run_research_question_suite_kaggle.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["sumukhvm2002/dissertation-research-question-suite-source"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

@@ -1,0 +1,14 @@
+{
+  "id": "sumukhvm2002/fscoco10-baseline-ablations",
+  "title": "FSCOCO10 Baseline Ablations",
+  "code_file": "run_fscoco10_baseline_ablation.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["sumukhvm2002/fscoco10-baseline-comparison-source", "sumukhvm2002/fscoco10-baseline-ablation-source"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

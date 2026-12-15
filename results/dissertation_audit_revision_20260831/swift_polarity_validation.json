@@ -1,0 +1,2286 @@
+{
+  "targets": 570,
+  "outputs": 3420,
+  "checks": [
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 26123
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 5480
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 8191
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 8986
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 10806
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 12666
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 13197
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 5963
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 8107
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 8863
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 10494
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 12259
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 12815
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 5638
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 7808
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 9509
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 10741
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 11292
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_aircraft_03423.png",
+      "stroke_pixels": 13047
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 50045
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 6893
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 9724
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 12681
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 16419
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 16247
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 20491
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 6525
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 8094
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 12421
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 14192
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 16488
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 20008
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 7130
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 9482
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 12261
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 14462
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 17182
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_aircraft_03639.png",
+      "stroke_pixels": 18447
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 45521
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 6777
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 7967
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 11657
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 12941
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 16228
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 17386
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 6348
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 8530
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 10561
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 13002
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 14847
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 16688
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 5638
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 8204
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 11605
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 13530
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 14243
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_aircraft_04256.png",
+      "stroke_pixels": 15940
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_bird_04903.png",
+      "stroke_pixels": 69906
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_bird_04903.png",
+      "stroke_pixels": 6788
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_bird_04903.png",
+      "stroke_pixels": 8123
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_bird_04903.png",
+      "stroke_pixels": 12309
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_bird_04903.png",
+      "stroke_pixels": 14151
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_bird_04903.png",
+      "stroke_pixels": 17087
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_bird_04903.png",
+      "stroke_pixels": 18283
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_bird_04903.png",
+      "stroke_pixels": 6431
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_bird_04903.png",
+      "stroke_pixels": 8591
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_bird_04903.png",
+      "stroke_pixels": 11818
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_bird_04903.png",
+      "stroke_pixels": 14881
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_bird_04903.png",
+      "stroke_pixels": 16022
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_bird_04903.png",
+      "stroke_pixels": 18527
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_bird_04903.png",
+      "stroke_pixels": 6396
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_bird_04903.png",
+      "stroke_pixels": 9843
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_bird_04903.png",
+      "stroke_pixels": 11744
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_bird_04903.png",
+      "stroke_pixels": 15034
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_bird_04903.png",
+      "stroke_pixels": 16570
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_bird_04903.png",
+      "stroke_pixels": 17975
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_bird_08122.png",
+      "stroke_pixels": 19542
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_bird_08122.png",
+      "stroke_pixels": 6676
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_bird_08122.png",
+      "stroke_pixels": 10122
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_bird_08122.png",
+      "stroke_pixels": 10746
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_bird_08122.png",
+      "stroke_pixels": 12412
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_bird_08122.png",
+      "stroke_pixels": 12813
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_bird_08122.png",
+      "stroke_pixels": 15133
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_bird_08122.png",
+      "stroke_pixels": 6817
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_bird_08122.png",
+      "stroke_pixels": 9717
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_bird_08122.png",
+      "stroke_pixels": 11985
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_bird_08122.png",
+      "stroke_pixels": 12389
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_bird_08122.png",
+      "stroke_pixels": 14761
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_bird_08122.png",
+      "stroke_pixels": 13672
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_bird_08122.png",
+      "stroke_pixels": 6104
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_bird_08122.png",
+      "stroke_pixels": 8963
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_bird_08122.png",
+      "stroke_pixels": 9956
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_bird_08122.png",
+      "stroke_pixels": 12724
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_bird_08122.png",
+      "stroke_pixels": 14316
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_bird_08122.png",
+      "stroke_pixels": 13463
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_bird_09057.png",
+      "stroke_pixels": 69323
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_bird_09057.png",
+      "stroke_pixels": 1932
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_bird_09057.png",
+      "stroke_pixels": 2270
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_bird_09057.png",
+      "stroke_pixels": 2504
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_bird_09057.png",
+      "stroke_pixels": 2807
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_bird_09057.png",
+      "stroke_pixels": 2859
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_bird_09057.png",
+      "stroke_pixels": 3221
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_bird_09057.png",
+      "stroke_pixels": 1778
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_bird_09057.png",
+      "stroke_pixels": 1894
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_bird_09057.png",
+      "stroke_pixels": 2218
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_bird_09057.png",
+      "stroke_pixels": 3022
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_bird_09057.png",
+      "stroke_pixels": 2677
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_bird_09057.png",
+      "stroke_pixels": 2880
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_bird_09057.png",
+      "stroke_pixels": 1431
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_bird_09057.png",
+      "stroke_pixels": 2234
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_bird_09057.png",
+      "stroke_pixels": 2345
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_bird_09057.png",
+      "stroke_pixels": 2660
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_bird_09057.png",
+      "stroke_pixels": 2662
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_bird_09057.png",
+      "stroke_pixels": 2879
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_clock_03831.png",
+      "stroke_pixels": 50006
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_clock_03831.png",
+      "stroke_pixels": 5013
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_clock_03831.png",
+      "stroke_pixels": 5719
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_clock_03831.png",
+      "stroke_pixels": 8590
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_clock_03831.png",
+      "stroke_pixels": 9194
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_clock_03831.png",
+      "stroke_pixels": 10084
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_clock_03831.png",
+      "stroke_pixels": 9898
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_clock_03831.png",
+      "stroke_pixels": 4518
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_clock_03831.png",
+      "stroke_pixels": 6909
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_clock_03831.png",
+      "stroke_pixels": 7916
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_clock_03831.png",
+      "stroke_pixels": 9237
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_clock_03831.png",
+      "stroke_pixels": 11006
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_clock_03831.png",
+      "stroke_pixels": 11837
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_clock_03831.png",
+      "stroke_pixels": 4349
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_clock_03831.png",
+      "stroke_pixels": 6425
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_clock_03831.png",
+      "stroke_pixels": 8003
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_clock_03831.png",
+      "stroke_pixels": 10046
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_clock_03831.png",
+      "stroke_pixels": 10553
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_clock_03831.png",
+      "stroke_pixels": 11479
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_clock_04206.png",
+      "stroke_pixels": 53903
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_clock_04206.png",
+      "stroke_pixels": 9944
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_clock_04206.png",
+      "stroke_pixels": 12995
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_clock_04206.png",
+      "stroke_pixels": 15021
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_clock_04206.png",
+      "stroke_pixels": 19899
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_clock_04206.png",
+      "stroke_pixels": 23049
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_clock_04206.png",
+      "stroke_pixels": 24191
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_clock_04206.png",
+      "stroke_pixels": 9072
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_clock_04206.png",
+      "stroke_pixels": 12173
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_clock_04206.png",
+      "stroke_pixels": 14370
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_clock_04206.png",
+      "stroke_pixels": 19756
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_clock_04206.png",
+      "stroke_pixels": 21229
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_clock_04206.png",
+      "stroke_pixels": 23044
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_clock_04206.png",
+      "stroke_pixels": 10001
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_clock_04206.png",
+      "stroke_pixels": 13478
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_clock_04206.png",
+      "stroke_pixels": 15955
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_clock_04206.png",
+      "stroke_pixels": 19692
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_clock_04206.png",
+      "stroke_pixels": 22125
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_clock_04206.png",
+      "stroke_pixels": 23540
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_clock_05612.png",
+      "stroke_pixels": 24402
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_clock_05612.png",
+      "stroke_pixels": 7039
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_clock_05612.png",
+      "stroke_pixels": 10063
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_clock_05612.png",
+      "stroke_pixels": 13290
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_clock_05612.png",
+      "stroke_pixels": 15242
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_clock_05612.png",
+      "stroke_pixels": 17256
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_clock_05612.png",
+      "stroke_pixels": 18993
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_clock_05612.png",
+      "stroke_pixels": 7982
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_clock_05612.png",
+      "stroke_pixels": 10953
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_clock_05612.png",
+      "stroke_pixels": 13186
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_clock_05612.png",
+      "stroke_pixels": 16240
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_clock_05612.png",
+      "stroke_pixels": 17560
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_clock_05612.png",
+      "stroke_pixels": 19527
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_clock_05612.png",
+      "stroke_pixels": 7675
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_clock_05612.png",
+      "stroke_pixels": 10065
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_clock_05612.png",
+      "stroke_pixels": 13512
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_clock_05612.png",
+      "stroke_pixels": 15627
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_clock_05612.png",
+      "stroke_pixels": 17517
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_clock_05612.png",
+      "stroke_pixels": 20094
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_dog_01738.png",
+      "stroke_pixels": 63197
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_dog_01738.png",
+      "stroke_pixels": 7103
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_dog_01738.png",
+      "stroke_pixels": 10254
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_dog_01738.png",
+      "stroke_pixels": 12233
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_dog_01738.png",
+      "stroke_pixels": 15200
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_dog_01738.png",
+      "stroke_pixels": 18441
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_dog_01738.png",
+      "stroke_pixels": 22057
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_dog_01738.png",
+      "stroke_pixels": 7832
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_dog_01738.png",
+      "stroke_pixels": 10802
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_dog_01738.png",
+      "stroke_pixels": 13643
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_dog_01738.png",
+      "stroke_pixels": 16239
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_dog_01738.png",
+      "stroke_pixels": 19940
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_dog_01738.png",
+      "stroke_pixels": 19888
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_dog_01738.png",
+      "stroke_pixels": 7861
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_dog_01738.png",
+      "stroke_pixels": 9905
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_dog_01738.png",
+      "stroke_pixels": 12755
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_dog_01738.png",
+      "stroke_pixels": 16115
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_dog_01738.png",
+      "stroke_pixels": 18329
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_dog_01738.png",
+      "stroke_pixels": 21937
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_dog_02093.png",
+      "stroke_pixels": 18475
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_dog_02093.png",
+      "stroke_pixels": 5915
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_dog_02093.png",
+      "stroke_pixels": 7740
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_dog_02093.png",
+      "stroke_pixels": 9767
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_dog_02093.png",
+      "stroke_pixels": 12077
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_dog_02093.png",
+      "stroke_pixels": 14203
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_dog_02093.png",
+      "stroke_pixels": 15874
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_dog_02093.png",
+      "stroke_pixels": 5960
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_dog_02093.png",
+      "stroke_pixels": 8401
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_dog_02093.png",
+      "stroke_pixels": 9775
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_dog_02093.png",
+      "stroke_pixels": 12176
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_dog_02093.png",
+      "stroke_pixels": 14139
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_dog_02093.png",
+      "stroke_pixels": 15343
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_dog_02093.png",
+      "stroke_pixels": 5968
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_dog_02093.png",
+      "stroke_pixels": 8514
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_dog_02093.png",
+      "stroke_pixels": 10689
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_dog_02093.png",
+      "stroke_pixels": 12605
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_dog_02093.png",
+      "stroke_pixels": 14915
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_dog_02093.png",
+      "stroke_pixels": 16084
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_dog_07690.png",
+      "stroke_pixels": 47670
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_dog_07690.png",
+      "stroke_pixels": 5723
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_dog_07690.png",
+      "stroke_pixels": 7089
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_dog_07690.png",
+      "stroke_pixels": 9091
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_dog_07690.png",
+      "stroke_pixels": 10996
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_dog_07690.png",
+      "stroke_pixels": 13364
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_dog_07690.png",
+      "stroke_pixels": 13604
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_dog_07690.png",
+      "stroke_pixels": 5325
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_dog_07690.png",
+      "stroke_pixels": 7724
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_dog_07690.png",
+      "stroke_pixels": 9530
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_dog_07690.png",
+      "stroke_pixels": 11455
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_dog_07690.png",
+      "stroke_pixels": 12777
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_dog_07690.png",
+      "stroke_pixels": 13400
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_dog_07690.png",
+      "stroke_pixels": 5995
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_dog_07690.png",
+      "stroke_pixels": 7106
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_dog_07690.png",
+      "stroke_pixels": 9116
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_dog_07690.png",
+      "stroke_pixels": 10889
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_dog_07690.png",
+      "stroke_pixels": 13530
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_dog_07690.png",
+      "stroke_pixels": 14037
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_elephant_01751.png",
+      "stroke_pixels": 51051
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_elephant_01751.png",
+      "stroke_pixels": 5338
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_elephant_01751.png",
+      "stroke_pixels": 6361
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_elephant_01751.png",
+      "stroke_pixels": 8541
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_elephant_01751.png",
+      "stroke_pixels": 9869
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_elephant_01751.png",
+      "stroke_pixels": 10834
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_elephant_01751.png",
+      "stroke_pixels": 12195
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_elephant_01751.png",
+      "stroke_pixels": 5081
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_elephant_01751.png",
+      "stroke_pixels": 6128
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_elephant_01751.png",
+      "stroke_pixels": 9355
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_elephant_01751.png",
+      "stroke_pixels": 9870
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_elephant_01751.png",
+      "stroke_pixels": 10444
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_elephant_01751.png",
+      "stroke_pixels": 11969
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_elephant_01751.png",
+      "stroke_pixels": 4799
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_elephant_01751.png",
+      "stroke_pixels": 6718
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_elephant_01751.png",
+      "stroke_pixels": 8951
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_elephant_01751.png",
+      "stroke_pixels": 9906
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_elephant_01751.png",
+      "stroke_pixels": 10941
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_elephant_01751.png",
+      "stroke_pixels": 12237
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_elephant_04018.png",
+      "stroke_pixels": 38355
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_elephant_04018.png",
+      "stroke_pixels": 5441
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_elephant_04018.png",
+      "stroke_pixels": 6323
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_elephant_04018.png",
+      "stroke_pixels": 7693
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_elephant_04018.png",
+      "stroke_pixels": 8249
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_elephant_04018.png",
+      "stroke_pixels": 10531
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_elephant_04018.png",
+      "stroke_pixels": 11149
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_elephant_04018.png",
+      "stroke_pixels": 5277
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_elephant_04018.png",
+      "stroke_pixels": 6517
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_elephant_04018.png",
+      "stroke_pixels": 7659
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_elephant_04018.png",
+      "stroke_pixels": 8689
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_elephant_04018.png",
+      "stroke_pixels": 9804
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_elephant_04018.png",
+      "stroke_pixels": 11100
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_elephant_04018.png",
+      "stroke_pixels": 4930
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_elephant_04018.png",
+      "stroke_pixels": 6618
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_elephant_04018.png",
+      "stroke_pixels": 7589
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_elephant_04018.png",
+      "stroke_pixels": 10611
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_elephant_04018.png",
+      "stroke_pixels": 11411
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_elephant_04018.png",
+      "stroke_pixels": 10946
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_elephant_06706.png",
+      "stroke_pixels": 35482
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_elephant_06706.png",
+      "stroke_pixels": 6354
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_elephant_06706.png",
+      "stroke_pixels": 8004
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_elephant_06706.png",
+      "stroke_pixels": 10186
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_elephant_06706.png",
+      "stroke_pixels": 11122
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_elephant_06706.png",
+      "stroke_pixels": 11874
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_elephant_06706.png",
+      "stroke_pixels": 15027
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_elephant_06706.png",
+      "stroke_pixels": 6269
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_elephant_06706.png",
+      "stroke_pixels": 7406
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_elephant_06706.png",
+      "stroke_pixels": 9377
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_elephant_06706.png",
+      "stroke_pixels": 10769
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_elephant_06706.png",
+      "stroke_pixels": 12680
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_elephant_06706.png",
+      "stroke_pixels": 14155
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_elephant_06706.png",
+      "stroke_pixels": 5953
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_elephant_06706.png",
+      "stroke_pixels": 8274
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_elephant_06706.png",
+      "stroke_pixels": 9312
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_elephant_06706.png",
+      "stroke_pixels": 11735
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_elephant_06706.png",
+      "stroke_pixels": 11718
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_elephant_06706.png",
+      "stroke_pixels": 13075
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 30816
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 6330
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 9237
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 10491
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 13575
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 14593
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 16952
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 6512
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 8357
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 10507
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 12678
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 14526
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 16090
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 6714
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 8580
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 10705
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 13293
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 14937
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_giraffe_07448.png",
+      "stroke_pixels": 16157
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 53518
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 6839
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 8034
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 9324
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 11774
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 13405
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 15291
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 6576
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 8414
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 9946
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 12262
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 13826
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 14647
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 6144
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 8227
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 11713
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 12048
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 14317
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_giraffe_08951.png",
+      "stroke_pixels": 12592
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 54865
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 7150
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 10567
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 13487
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 16241
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 17739
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 21815
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 6765
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 9894
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 12393
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 16223
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 19416
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 20866
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 6972
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 9633
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 12683
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 16833
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 18477
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_giraffe_09719.png",
+      "stroke_pixels": 21986
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_horse_00310.png",
+      "stroke_pixels": 58564
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_horse_00310.png",
+      "stroke_pixels": 7238
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_horse_00310.png",
+      "stroke_pixels": 9136
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_horse_00310.png",
+      "stroke_pixels": 12069
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_horse_00310.png",
+      "stroke_pixels": 13877
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_horse_00310.png",
+      "stroke_pixels": 17279
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_horse_00310.png",
+      "stroke_pixels": 19722
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_horse_00310.png",
+      "stroke_pixels": 7533
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_horse_00310.png",
+      "stroke_pixels": 10379
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_horse_00310.png",
+      "stroke_pixels": 13004
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_horse_00310.png",
+      "stroke_pixels": 15318
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_horse_00310.png",
+      "stroke_pixels": 17262
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_horse_00310.png",
+      "stroke_pixels": 18532
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_horse_00310.png",
+      "stroke_pixels": 7188
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_horse_00310.png",
+      "stroke_pixels": 9583
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_horse_00310.png",
+      "stroke_pixels": 12778
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_horse_00310.png",
+      "stroke_pixels": 14321
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_horse_00310.png",
+      "stroke_pixels": 15808
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_horse_00310.png",
+      "stroke_pixels": 17815
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_horse_01254.png",
+      "stroke_pixels": 43632
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_horse_01254.png",
+      "stroke_pixels": 2769
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_horse_01254.png",
+      "stroke_pixels": 3287
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_horse_01254.png",
+      "stroke_pixels": 4070
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_horse_01254.png",
+      "stroke_pixels": 5312
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_horse_01254.png",
+      "stroke_pixels": 5352
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_horse_01254.png",
+      "stroke_pixels": 6396
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_horse_01254.png",
+      "stroke_pixels": 3021
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_horse_01254.png",
+      "stroke_pixels": 3829
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_horse_01254.png",
+      "stroke_pixels": 4134
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_horse_01254.png",
+      "stroke_pixels": 4983
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_horse_01254.png",
+      "stroke_pixels": 5628
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_horse_01254.png",
+      "stroke_pixels": 5912
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_horse_01254.png",
+      "stroke_pixels": 2785
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_horse_01254.png",
+      "stroke_pixels": 3662
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_horse_01254.png",
+      "stroke_pixels": 4631
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_horse_01254.png",
+      "stroke_pixels": 4530
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_horse_01254.png",
+      "stroke_pixels": 5475
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_horse_01254.png",
+      "stroke_pixels": 5462
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_horse_08155.png",
+      "stroke_pixels": 26490
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_horse_08155.png",
+      "stroke_pixels": 7890
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_horse_08155.png",
+      "stroke_pixels": 8449
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_horse_08155.png",
+      "stroke_pixels": 11535
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_horse_08155.png",
+      "stroke_pixels": 14088
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_horse_08155.png",
+      "stroke_pixels": 19545
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_horse_08155.png",
+      "stroke_pixels": 19077
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_horse_08155.png",
+      "stroke_pixels": 6523
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_horse_08155.png",
+      "stroke_pixels": 10414
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_horse_08155.png",
+      "stroke_pixels": 13811
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_horse_08155.png",
+      "stroke_pixels": 15778
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_horse_08155.png",
+      "stroke_pixels": 16902
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_horse_08155.png",
+      "stroke_pixels": 20310
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_horse_08155.png",
+      "stroke_pixels": 7771
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_horse_08155.png",
+      "stroke_pixels": 10858
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_horse_08155.png",
+      "stroke_pixels": 12529
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_horse_08155.png",
+      "stroke_pixels": 14347
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_horse_08155.png",
+      "stroke_pixels": 18003
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_horse_08155.png",
+      "stroke_pixels": 19763
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_kite_00499.png",
+      "stroke_pixels": 49312
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_kite_00499.png",
+      "stroke_pixels": 6232
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_kite_00499.png",
+      "stroke_pixels": 8408
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_kite_00499.png",
+      "stroke_pixels": 11956
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_kite_00499.png",
+      "stroke_pixels": 14368
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_kite_00499.png",
+      "stroke_pixels": 14724
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_kite_00499.png",
+      "stroke_pixels": 16997
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_kite_00499.png",
+      "stroke_pixels": 6797
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_kite_00499.png",
+      "stroke_pixels": 8362
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_kite_00499.png",
+      "stroke_pixels": 10458
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_kite_00499.png",
+      "stroke_pixels": 13371
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_kite_00499.png",
+      "stroke_pixels": 15099
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_kite_00499.png",
+      "stroke_pixels": 18038
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_kite_00499.png",
+      "stroke_pixels": 6224
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_kite_00499.png",
+      "stroke_pixels": 9260
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_kite_00499.png",
+      "stroke_pixels": 11307
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_kite_00499.png",
+      "stroke_pixels": 14068
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_kite_00499.png",
+      "stroke_pixels": 15606
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_kite_00499.png",
+      "stroke_pixels": 17135
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_kite_07318.png",
+      "stroke_pixels": 45054
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_kite_07318.png",
+      "stroke_pixels": 6359
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_kite_07318.png",
+      "stroke_pixels": 7740
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_kite_07318.png",
+      "stroke_pixels": 9525
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_kite_07318.png",
+      "stroke_pixels": 11904
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_kite_07318.png",
+      "stroke_pixels": 12994
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_kite_07318.png",
+      "stroke_pixels": 14334
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_kite_07318.png",
+      "stroke_pixels": 5707
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_kite_07318.png",
+      "stroke_pixels": 8026
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_kite_07318.png",
+      "stroke_pixels": 10604
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_kite_07318.png",
+      "stroke_pixels": 12319
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_kite_07318.png",
+      "stroke_pixels": 12370
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_kite_07318.png",
+      "stroke_pixels": 14438
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_kite_07318.png",
+      "stroke_pixels": 6025
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_kite_07318.png",
+      "stroke_pixels": 7555
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_kite_07318.png",
+      "stroke_pixels": 10176
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_kite_07318.png",
+      "stroke_pixels": 11487
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_kite_07318.png",
+      "stroke_pixels": 12774
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_kite_07318.png",
+      "stroke_pixels": 13300
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_kite_07625.png",
+      "stroke_pixels": 28215
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_kite_07625.png",
+      "stroke_pixels": 5780
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_kite_07625.png",
+      "stroke_pixels": 9208
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_kite_07625.png",
+      "stroke_pixels": 10951
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_kite_07625.png",
+      "stroke_pixels": 13376
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_kite_07625.png",
+      "stroke_pixels": 14780
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_kite_07625.png",
+      "stroke_pixels": 16578
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_kite_07625.png",
+      "stroke_pixels": 5946
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_kite_07625.png",
+      "stroke_pixels": 8996
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_kite_07625.png",
+      "stroke_pixels": 11255
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_kite_07625.png",
+      "stroke_pixels": 13261
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_kite_07625.png",
+      "stroke_pixels": 14808
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_kite_07625.png",
+      "stroke_pixels": 18103
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_kite_07625.png",
+      "stroke_pixels": 5319
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_kite_07625.png",
+      "stroke_pixels": 9603
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_kite_07625.png",
+      "stroke_pixels": 11565
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_kite_07625.png",
+      "stroke_pixels": 12966
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_kite_07625.png",
+      "stroke_pixels": 14956
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_kite_07625.png",
+      "stroke_pixels": 18033
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_train_02862.png",
+      "stroke_pixels": 62219
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_train_02862.png",
+      "stroke_pixels": 4873
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_train_02862.png",
+      "stroke_pixels": 7427
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_train_02862.png",
+      "stroke_pixels": 8807
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_train_02862.png",
+      "stroke_pixels": 11186
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_train_02862.png",
+      "stroke_pixels": 13180
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_train_02862.png",
+      "stroke_pixels": 14415
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_train_02862.png",
+      "stroke_pixels": 5300
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_train_02862.png",
+      "stroke_pixels": 8143
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_train_02862.png",
+      "stroke_pixels": 9236
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_train_02862.png",
+      "stroke_pixels": 10624
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_train_02862.png",
+      "stroke_pixels": 12114
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_train_02862.png",
+      "stroke_pixels": 15237
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_train_02862.png",
+      "stroke_pixels": 4701
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_train_02862.png",
+      "stroke_pixels": 7106
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_train_02862.png",
+      "stroke_pixels": 8558
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_train_02862.png",
+      "stroke_pixels": 10515
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_train_02862.png",
+      "stroke_pixels": 13028
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_train_02862.png",
+      "stroke_pixels": 14859
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_train_06992.png",
+      "stroke_pixels": 46930
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_train_06992.png",
+      "stroke_pixels": 5250
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_train_06992.png",
+      "stroke_pixels": 7366
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_train_06992.png",
+      "stroke_pixels": 9495
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_train_06992.png",
+      "stroke_pixels": 12115
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_train_06992.png",
+      "stroke_pixels": 13832
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_train_06992.png",
+      "stroke_pixels": 15898
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_train_06992.png",
+      "stroke_pixels": 5119
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_train_06992.png",
+      "stroke_pixels": 8478
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_train_06992.png",
+      "stroke_pixels": 10330
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_train_06992.png",
+      "stroke_pixels": 11844
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_train_06992.png",
+      "stroke_pixels": 13026
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_train_06992.png",
+      "stroke_pixels": 14709
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_train_06992.png",
+      "stroke_pixels": 5361
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_train_06992.png",
+      "stroke_pixels": 6959
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_train_06992.png",
+      "stroke_pixels": 9030
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_train_06992.png",
+      "stroke_pixels": 11744
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_train_06992.png",
+      "stroke_pixels": 13584
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_train_06992.png",
+      "stroke_pixels": 15482
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_train_09532.png",
+      "stroke_pixels": 92625
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_train_09532.png",
+      "stroke_pixels": 6408
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_train_09532.png",
+      "stroke_pixels": 8235
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_train_09532.png",
+      "stroke_pixels": 11034
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_train_09532.png",
+      "stroke_pixels": 13048
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_train_09532.png",
+      "stroke_pixels": 16550
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_train_09532.png",
+      "stroke_pixels": 17807
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_train_09532.png",
+      "stroke_pixels": 6043
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_train_09532.png",
+      "stroke_pixels": 8828
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_train_09532.png",
+      "stroke_pixels": 11606
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_train_09532.png",
+      "stroke_pixels": 13890
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_train_09532.png",
+      "stroke_pixels": 15795
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_train_09532.png",
+      "stroke_pixels": 17024
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_train_09532.png",
+      "stroke_pixels": 6492
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_train_09532.png",
+      "stroke_pixels": 7784
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_train_09532.png",
+      "stroke_pixels": 11338
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_train_09532.png",
+      "stroke_pixels": 15138
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_train_09532.png",
+      "stroke_pixels": 14837
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_train_09532.png",
+      "stroke_pixels": 17213
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_zebra_02647.png",
+      "stroke_pixels": 50080
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_zebra_02647.png",
+      "stroke_pixels": 2547
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_zebra_02647.png",
+      "stroke_pixels": 3207
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_zebra_02647.png",
+      "stroke_pixels": 3569
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_zebra_02647.png",
+      "stroke_pixels": 3887
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_zebra_02647.png",
+      "stroke_pixels": 4184
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_zebra_02647.png",
+      "stroke_pixels": 5103
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_zebra_02647.png",
+      "stroke_pixels": 2471
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_zebra_02647.png",
+      "stroke_pixels": 2957
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_zebra_02647.png",
+      "stroke_pixels": 3534
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_zebra_02647.png",
+      "stroke_pixels": 4050
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_zebra_02647.png",
+      "stroke_pixels": 4615
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_zebra_02647.png",
+      "stroke_pixels": 4531
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_zebra_02647.png",
+      "stroke_pixels": 2455
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_zebra_02647.png",
+      "stroke_pixels": 3312
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_zebra_02647.png",
+      "stroke_pixels": 3966
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_zebra_02647.png",
+      "stroke_pixels": 4209
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_zebra_02647.png",
+      "stroke_pixels": 4881
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_zebra_02647.png",
+      "stroke_pixels": 5119
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_zebra_03404.png",
+      "stroke_pixels": 62861
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_zebra_03404.png",
+      "stroke_pixels": 5930
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_zebra_03404.png",
+      "stroke_pixels": 7039
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_zebra_03404.png",
+      "stroke_pixels": 9780
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_zebra_03404.png",
+      "stroke_pixels": 11082
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_zebra_03404.png",
+      "stroke_pixels": 12819
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_zebra_03404.png",
+      "stroke_pixels": 14687
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_zebra_03404.png",
+      "stroke_pixels": 5052
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_zebra_03404.png",
+      "stroke_pixels": 7676
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_zebra_03404.png",
+      "stroke_pixels": 9276
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_zebra_03404.png",
+      "stroke_pixels": 11168
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_zebra_03404.png",
+      "stroke_pixels": 12758
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_zebra_03404.png",
+      "stroke_pixels": 14159
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_zebra_03404.png",
+      "stroke_pixels": 5350
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_zebra_03404.png",
+      "stroke_pixels": 7085
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_zebra_03404.png",
+      "stroke_pixels": 10528
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_zebra_03404.png",
+      "stroke_pixels": 12115
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_zebra_03404.png",
+      "stroke_pixels": 12605
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_zebra_03404.png",
+      "stroke_pixels": 14396
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/source/human_sketches/fscoco10_zebra_07065.png",
+      "stroke_pixels": 35721
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_08/fscoco10_zebra_07065.png",
+      "stroke_pixels": 5293
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_12/fscoco10_zebra_07065.png",
+      "stroke_pixels": 6899
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_17/fscoco10_zebra_07065.png",
+      "stroke_pixels": 8824
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_22/fscoco10_zebra_07065.png",
+      "stroke_pixels": 10877
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_27/fscoco10_zebra_07065.png",
+      "stroke_pixels": 11320
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000020/strokes_32/fscoco10_zebra_07065.png",
+      "stroke_pixels": 13851
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_08/fscoco10_zebra_07065.png",
+      "stroke_pixels": 5200
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_12/fscoco10_zebra_07065.png",
+      "stroke_pixels": 6662
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_17/fscoco10_zebra_07065.png",
+      "stroke_pixels": 8992
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_22/fscoco10_zebra_07065.png",
+      "stroke_pixels": 10804
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_27/fscoco10_zebra_07065.png",
+      "stroke_pixels": 12217
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000120/strokes_32/fscoco10_zebra_07065.png",
+      "stroke_pixels": 13735
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_08/fscoco10_zebra_07065.png",
+      "stroke_pixels": 5484
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_12/fscoco10_zebra_07065.png",
+      "stroke_pixels": 7127
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_17/fscoco10_zebra_07065.png",
+      "stroke_pixels": 9082
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_22/fscoco10_zebra_07065.png",
+      "stroke_pixels": 10384
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_27/fscoco10_zebra_07065.png",
+      "stroke_pixels": 12214
+    },
+    {
+      "path": "results/kaggle/swiftsketch_controlnet_study_v5/extracted/kaggle/working/swiftsketch_controlnet_study/swiftsketch_png/seed_000220/strokes_32/fscoco10_zebra_07065.png",
+      "stroke_pixels": 12814
+    }
+  ]
+}

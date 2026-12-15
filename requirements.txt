@@ -1,0 +1,47 @@
+# Core dependencies for sketch-conditioned image generation
+# Compatible with macOS (Apple Silicon MPS), Linux (CUDA), and CPU
+
+# PyTorch - install with appropriate backend:
+# macOS (MPS/Apple Silicon): conda install pytorch::pytorch torchvision
+# CUDA 12.1: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# CPU only: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Diffusion models
+diffusers>=0.27.0
+transformers>=4.38.0
+accelerate>=0.27.0
+
+# Computer vision & image processing
+opencv-python-headless>=4.8.0
+Pillow>=10.0.0
+
+# Data handling
+datasets>=2.14.0
+huggingface-hub>=0.20.0
+
+# Scientific computing
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Evaluation metrics
+lpips>=0.1.4
+open-clip-torch>=3.0.0
+scikit-image>=0.25.0
+
+# Official Readout Guidance baseline
+einops>=0.8.0
+omegaconf>=2.3.0
+fvcore>=0.1.5.post20221221
+scikit-learn>=1.5.0
+ipython>=8.0.0
+
+# Utilities
+tqdm>=4.65.0
+matplotlib>=3.7.0
+
+# Development and statistically robust reporting
+pytest>=8.0.0
+pandas>=2.1.0
+clean-fid>=0.1.35

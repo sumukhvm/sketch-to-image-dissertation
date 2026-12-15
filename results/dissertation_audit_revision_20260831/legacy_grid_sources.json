@@ -1,0 +1,80 @@
+[
+  {
+    "sample": "fscoco_07241",
+    "condition": "sketch_only",
+    "seed": 42,
+    "paths": [
+      "data/fscoco_heldout_n100_seed2026/sketches/fscoco_07241.png",
+      "data/fscoco_heldout_n100_seed2026/photos/fscoco_07241.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_07241/sketch_only/controlnet_sd15/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_07241/sketch_only/t2i_adapter/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_07241/sketch_only/sd15_img2img/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_07241/sketch_only/instruct_pix2pix/generated.png"
+    ]
+  },
+  {
+    "sample": "fscoco_06710",
+    "condition": "sketch_only",
+    "seed": 42,
+    "paths": [
+      "data/fscoco_heldout_n100_seed2026/sketches/fscoco_06710.png",
+      "data/fscoco_heldout_n100_seed2026/photos/fscoco_06710.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_06710/sketch_only/controlnet_sd15/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_06710/sketch_only/t2i_adapter/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_06710/sketch_only/sd15_img2img/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_06710/sketch_only/instruct_pix2pix/generated.png"
+    ]
+  },
+  {
+    "sample": "fscoco_00436",
+    "condition": "sketch_only",
+    "seed": 42,
+    "paths": [
+      "data/fscoco_heldout_n100_seed2026/sketches/fscoco_00436.png",
+      "data/fscoco_heldout_n100_seed2026/photos/fscoco_00436.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_00436/sketch_only/controlnet_sd15/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_00436/sketch_only/t2i_adapter/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_00436/sketch_only/sd15_img2img/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_00436/sketch_only/instruct_pix2pix/generated.png"
+    ]
+  },
+  {
+    "sample": "fscoco_07241",
+    "condition": "sketch_text",
+    "seed": 42,
+    "paths": [
+      "data/fscoco_heldout_n100_seed2026/sketches/fscoco_07241.png",
+      "data/fscoco_heldout_n100_seed2026/photos/fscoco_07241.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_07241/sketch_text/controlnet_sd15/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_07241/sketch_text/t2i_adapter/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_07241/sketch_text/sd15_img2img/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_07241/sketch_text/instruct_pix2pix/generated.png"
+    ]
+  },
+  {
+    "sample": "fscoco_06710",
+    "condition": "sketch_text",
+    "seed": 42,
+    "paths": [
+      "data/fscoco_heldout_n100_seed2026/sketches/fscoco_06710.png",
+      "data/fscoco_heldout_n100_seed2026/photos/fscoco_06710.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_06710/sketch_text/controlnet_sd15/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_06710/sketch_text/t2i_adapter/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_06710/sketch_text/sd15_img2img/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_06710/sketch_text/instruct_pix2pix/generated.png"
+    ]
+  },
+  {
+    "sample": "fscoco_00436",
+    "condition": "sketch_text",
+    "seed": 42,
+    "paths": [
+      "data/fscoco_heldout_n100_seed2026/sketches/fscoco_00436.png",
+      "data/fscoco_heldout_n100_seed2026/photos/fscoco_00436.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_00436/sketch_text/controlnet_sd15/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_00436/sketch_text/t2i_adapter/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_00436/sketch_text/sd15_img2img/generated.png",
+      "results/nmap_v4_fscoco_heldout_n100/runs/seed_000042/fscoco_00436/sketch_text/instruct_pix2pix/generated.png"
+    ]
+  }
+]

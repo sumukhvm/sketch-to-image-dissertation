@@ -1,0 +1,14 @@
+{
+  "id": "sumukhvm2002/fscoco10-baseline-gap-abstraction-t4",
+  "title": "FSCOCO10 Baseline Gap Abstraction T4",
+  "code_file": "run_fscoco10_gap_abstraction.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["sumukhvm2002/fscoco10-gap-study-source", "sumukhvm2002/fscoco10-gap-study-code"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

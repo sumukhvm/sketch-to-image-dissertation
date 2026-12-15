@@ -1,0 +1,38 @@
+{
+  "geometry_manifest_sha256": "72f28ff9b1e839b91d01ec7ab2e88cdffd7a106d766d745c8ad7f0da4b729262",
+  "statistics": "Within-drawing seed averages; external tests cluster by photo pixel hash; two-sided Wilcoxon; Holm within named family",
+  "bootstrap_draws": 5000,
+  "independent_external_photos": {
+    "ChairV2": 27,
+    "ShoeV2": 26
+  },
+  "files": {
+    "three_seed_summary.csv": "b9a3426b07a6fd9405898e076915174ff9e38878b35e786a44a1f6f4696b51ea",
+    "gap_abstraction_metrics.csv": "a9ebddf4ce468745d9feadf2f66ed0be0b31b38c0c6a46960107c1c22c104a93",
+    "rq_primary_metrics.csv": "03854c6fa8aa6dcfa9bc86f680487cf1e0f56d0b1b77f7b10a7e13162e666b30",
+    "calibration_selected_and_test_transfer.csv": "2f0ea501ac8acdce29967952ebdbaefa495a9c7256148b85f2e8dfb2aed64874",
+    "gap_conventions.csv": "db1b5714e784ffd642e1d9223b0c7874ce1c6cea372cbb001da4a38807e880fd",
+    "rq_tests.csv": "7c25c2c69beba10f077170d3a9158e8af4fad87946ad293296f65f553ef1fba3",
+    "calibration_all_train_settings.csv": "4630852a2a7e72366aeade579969d5fb5abfd39e1f3bb84a9559b97bfe0071d0",
+    "gap_curves.csv": "84d160f4dcae0ce7c91f8f2a9dfb6cacf462d6356e489e85a29077182339ce6f",
+    "external_photo_clusters.csv": "6c7ae0f6b960ee3564bc9140d292afe5c36d2f34b1976875151aa4715a4644b6",
+    "rq_group_summary.csv": "5870a740959b0ae10be3d66a12a9c98d6e90ff6765c77f5fd4624109c6a57cbd",
+    "external_summary.csv": "d56b8881243c0bd30593073957eeb1c6b7b81004b1d86b168cd09eebffce2144",
+    "gap_tests.csv": "26fcbaf7c8bdee53547956b1bf0c262ae652b98049adc22cc0b8290cc8d59f34",
+    "rq_conflict_metrics.csv": "0f98c27881b7512d2890d4331e0314a33f7c682cf907fa6c7750af33f3943573",
+    "main_metrics.csv": "2be72c9df2dee89ec07abcf0d48c16a2d5d1787180e167d18cf8428bdce65c34",
+    "three_seed_joined.csv": "d259ece11c5d01e0d109648f68dc3183afac8f7f0cacdfe6be3e38a0fe64b880",
+    "rq_external_metrics.csv": "ed862fa4e8419ce9abf8ff85f8a591a9e9ba291aaff422e75dd534929d53f0bd",
+    "main_text_effects.csv": "cb1afee788c487631a7c2450c355648ef08030333112d5ce7a03135d689ecf1a",
+    "main_aggregate.csv": "cb47e41b27108976d073ac74da4c7f402ba8841b8c8d350fc6942547f4917cb8",
+    "main_strata.csv": "a92d9c83e63e36dd7411796954bb99a1c45ec4d9a8ba975420298902731c627a",
+    "gap_calibration_metrics.csv": "db001c72773d9e8dac5eccee9d7005e66a46cb8b38236e407ed68a7fe0a734ca",
+    "gap_causal_metrics.csv": "43bfb5bc8caa733e65b076926ef7e760d6e933f0498862197c470058abf024ec",
+    "gap_transfer_metrics.csv": "35d2b94a4a87431203e96df85eaedee9ca2d864494ca3f9249b77fe5862c6400",
+    "checkpoint_summary.csv": "cccdafe7c5707f47a194fb1fc2e2b6f972cec6f091dad8bdb6e931d7590a10eb",
+    "external_drawing_means.csv": "522cfbbeb0163a3b3da2431bd27123211d6305d142393b628f4857c2d7d7ffe3",
+    "gap_causal_summary.csv": "d9aa807677ff48b3d0f26680a1049c812519a37030a45fb9e60cc7d2e11f6445",
+    "rq_remaining_metrics.csv": "8bf94ef5a0313afacc1a89f788705267d4c1deaf3c43ae59cc0e6174a5b45863",
+    "stroke_summary.csv": "bcb247bb42b26a517ec9d1a0e9299d57b5a9cccc91b10643145ab4cf01f9819c"
+  }
+}

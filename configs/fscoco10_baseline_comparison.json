@@ -1,0 +1,18 @@
+{
+  "experiment_name": "fscoco10_controlnet_t2i_three_seed",
+  "sketch_dir": "data/fscoco10_seed2026/test/sketches",
+  "dataset_manifest": "data/fscoco10_seed2026/test/prompt_map.json",
+  "output_dir": "results/fscoco10_baseline_comparison",
+  "methods": ["controlnet_sd15", "t2i_adapter"],
+  "conditions": ["sketch_only", "sketch_text"],
+  "seeds": [42, 142, 242],
+  "steps": 20,
+  "guidance": 7.5,
+  "size": 512,
+  "controlnet_model": "sd15_scribble",
+  "reference_method": "controlnet_sd15",
+  "bootstrap_samples": 5000,
+  "distribution_min_samples": 100,
+  "distribution_device": "cpu",
+  "human_eval_cases_per_condition": 0
+}

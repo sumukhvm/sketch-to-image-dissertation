@@ -1,0 +1,16 @@
+{
+  "experiment_name": "fscoco10_baseline_strength_and_abstraction_ablations",
+  "dataset": "FS-COCO-10 frozen test split",
+  "methods": ["controlnet_sd15", "t2i_adapter"],
+  "strength_grid": [0.4, 0.7, 1.0],
+  "strength_samples": 100,
+  "strength_conditions": ["sketch_only", "sketch_text"],
+  "abstraction_operations": ["regional_deletion", "fragmentation", "distortion"],
+  "abstraction_severities": [0.0, 0.25, 0.5, 0.75, 1.0],
+  "abstraction_samples": "3 per category x 10 categories = 30",
+  "abstraction_condition": "sketch_only",
+  "steps": 20,
+  "guidance_scale": 7.5,
+  "seed": 42,
+  "expected_generated_images": 2100
+}

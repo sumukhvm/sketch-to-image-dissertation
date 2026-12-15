@@ -1,0 +1,14 @@
+{
+  "id": "sumukhvm2002/dissertation-remaining-ablation-recovery",
+  "title": "Dissertation Remaining Ablation Recovery",
+  "code_file": "recover_remaining_ablation_outputs.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["sumukhvm2002/dissertation-remaining-automatic-ablations"],
+  "model_sources": []
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "family": "blank_endpoint",
+    "sketch": "fscoco10_train_05029",
+    "method": "t2i_adapter",
+    "seed": 42,
+    "selection_drop": 0.41136172413825994,
+    "panels": [
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/abstraction/t2i_adapter/test/fscoco10_train_05029/abstraction__sketch_only__generic__matched__regional_deletion__canonical__sev_0_00__scale_1_00__seed_42/input_sketch.png",
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/abstraction/t2i_adapter/test/fscoco10_train_05029/abstraction__sketch_only__generic__matched__regional_deletion__canonical__sev_1_00__scale_1_00__seed_42/condition_image.png",
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/abstraction/t2i_adapter/test/fscoco10_train_05029/abstraction__sketch_only__generic__matched__regional_deletion__canonical__sev_0_00__scale_1_00__seed_42/generated.png",
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/abstraction/t2i_adapter/test/fscoco10_train_05029/abstraction__sketch_only__generic__matched__regional_deletion__canonical__sev_1_00__scale_1_00__seed_42/generated.png"
+    ],
+    "rule": "Largest CLIP-I drop, distinct categories; fixed paired seed"
+  },
+  {
+    "family": "blank_endpoint",
+    "sketch": "fscoco10_elephant_04426",
+    "method": "controlnet_sd15",
+    "seed": 42,
+    "selection_drop": 0.34772996604442596,
+    "panels": [
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/abstraction/controlnet_sd15/test/fscoco10_elephant_04426/abstraction__sketch_only__generic__matched__regional_deletion__canonical__sev_0_00__scale_1_00__seed_42/input_sketch.png",
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/abstraction/controlnet_sd15/test/fscoco10_elephant_04426/abstraction__sketch_only__generic__matched__regional_deletion__canonical__sev_1_00__scale_1_00__seed_42/condition_image.png",
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/abstraction/controlnet_sd15/test/fscoco10_elephant_04426/abstraction__sketch_only__generic__matched__regional_deletion__canonical__sev_0_00__scale_1_00__seed_42/generated.png",
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/abstraction/controlnet_sd15/test/fscoco10_elephant_04426/abstraction__sketch_only__generic__matched__regional_deletion__canonical__sev_1_00__scale_1_00__seed_42/generated.png"
+    ],
+    "rule": "Largest CLIP-I drop, distinct categories; fixed paired seed"
+  },
+  {
+    "family": "shuffled",
+    "sketch": "fscoco10_bird_03624",
+    "method": "t2i_adapter",
+    "seed": 42,
+    "selection_drop": 0.37500256299972534,
+    "panels": [
+      "results/kaggle/fscoco10_gap_causal_t4_download/fscoco10_gap_causal/runs/causal/t2i_adapter/test/fscoco10_bird_03624/causal__sketch_only__generic__matched__none__canonical__sev_0_00__scale_1_00__seed_42/input_sketch.png",
+      "results/kaggle/fscoco10_gap_causal_t4_download/fscoco10_gap_causal/runs/causal/t2i_adapter/test/fscoco10_bird_03624/causal__sketch_only__generic__shuffled__none__canonical__sev_0_00__scale_1_00__seed_42/condition_image.png",
+      "results/kaggle/fscoco10_gap_causal_t4_download/fscoco10_gap_causal/runs/causal/t2i_adapter/test/fscoco10_bird_03624/causal__sketch_only__generic__matched__none__canonical__sev_0_00__scale_1_00__seed_42/generated.png",
+      "results/kaggle/fscoco10_gap_causal_t4_download/fscoco10_gap_causal/runs/causal/t2i_adapter/test/fscoco10_bird_03624/causal__sketch_only__generic__shuffled__none__canonical__sev_0_00__scale_1_00__seed_42/generated.png"
+    ],
+    "rule": "Largest CLIP-I drop, distinct categories; fixed paired seed"
+  },
+  {
+    "family": "shuffled",
+    "sketch": "fscoco10_aircraft_03423",
+    "method": "controlnet_sd15",
+    "seed": 42,
+    "selection_drop": 0.32231903076171875,
+    "panels": [
+      "results/kaggle/fscoco10_gap_causal_t4_download/fscoco10_gap_causal/runs/causal/controlnet_sd15/test/fscoco10_aircraft_03423/causal__sketch_only__generic__matched__none__canonical__sev_0_00__scale_1_00__seed_42/input_sketch.png",
+      "results/kaggle/fscoco10_gap_causal_t4_download/fscoco10_gap_causal/runs/causal/controlnet_sd15/test/fscoco10_aircraft_03423/causal__sketch_only__generic__shuffled__none__canonical__sev_0_00__scale_1_00__seed_42/condition_image.png",
+      "results/kaggle/fscoco10_gap_causal_t4_download/fscoco10_gap_causal/runs/causal/controlnet_sd15/test/fscoco10_aircraft_03423/causal__sketch_only__generic__matched__none__canonical__sev_0_00__scale_1_00__seed_42/generated.png",
+      "results/kaggle/fscoco10_gap_causal_t4_download/fscoco10_gap_causal/runs/causal/controlnet_sd15/test/fscoco10_aircraft_03423/causal__sketch_only__generic__shuffled__none__canonical__sev_0_00__scale_1_00__seed_42/generated.png"
+    ],
+    "rule": "Largest CLIP-I drop, distinct categories; fixed paired seed"
+  },
+  {
+    "family": "polarity",
+    "sketch": "fscoco10_horse_06739",
+    "method": "controlnet_sd15",
+    "seed": 42,
+    "selection_drop": 0.3710529208183289,
+    "panels": [
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/convention/controlnet_sd15/test/fscoco10_horse_06739/convention__sketch_only__generic__matched__none__canonical__sev_0_00__scale_1_00__seed_42/input_sketch.png",
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/convention/controlnet_sd15/test/fscoco10_horse_06739/convention__sketch_only__generic__matched__none__inverted__sev_0_00__scale_1_00__seed_42/condition_image.png",
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/convention/controlnet_sd15/test/fscoco10_horse_06739/convention__sketch_only__generic__matched__none__canonical__sev_0_00__scale_1_00__seed_42/generated.png",
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/convention/controlnet_sd15/test/fscoco10_horse_06739/convention__sketch_only__generic__matched__none__inverted__sev_0_00__scale_1_00__seed_42/generated.png"
+    ],
+    "rule": "Largest CLIP-I drop, distinct categories; fixed paired seed"
+  },
+  {
+    "family": "polarity",
+    "sketch": "fscoco10_elephant_06706",
+    "method": "t2i_adapter",
+    "seed": 42,
+    "selection_drop": 0.29855519533157354,
+    "panels": [
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/convention/t2i_adapter/test/fscoco10_elephant_06706/convention__sketch_only__generic__matched__none__canonical__sev_0_00__scale_1_00__seed_42/input_sketch.png",
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/convention/t2i_adapter/test/fscoco10_elephant_06706/convention__sketch_only__generic__matched__none__inverted__sev_0_00__scale_1_00__seed_42/condition_image.png",
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/convention/t2i_adapter/test/fscoco10_elephant_06706/convention__sketch_only__generic__matched__none__canonical__sev_0_00__scale_1_00__seed_42/generated.png",
+      "results/kaggle/fscoco10_gap_abstraction_t4_download/kaggle/working/fscoco10_gap_abstraction/runs/convention/t2i_adapter/test/fscoco10_elephant_06706/convention__sketch_only__generic__matched__none__inverted__sev_0_00__scale_1_00__seed_42/generated.png"
+    ],
+    "rule": "Largest CLIP-I drop, distinct categories; fixed paired seed"
+  }
+]

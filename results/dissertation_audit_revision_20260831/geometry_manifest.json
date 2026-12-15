@@ -1,0 +1,121 @@
+{
+  "metric_version": "ink-polarity-v2",
+  "versions": {
+    "opencv": "5.0.0",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "skimage": "0.26.0"
+  },
+  "inference_performed": false,
+  "workers": 2,
+  "suites": {
+    "main": {
+      "source": "results/baseline_dissertation_analysis/per_image_metrics_with_abstraction.csv",
+      "source_sha256": "49f9ee4412e3022950046621407fbc1f27b25f3f7611ac7efbe59efd4289d7c4",
+      "script_sha256": "0887046aa79592f0dd75a1932106b0734e505ae4ab66022552ee0ee85c136c1d",
+      "output": "results/dissertation_audit_revision_20260831/main_metrics.csv",
+      "rows": 2400,
+      "sketches": 100,
+      "target_polarity": "dark_on_light",
+      "nonfinite_chamfer": 3,
+      "mean_edge_f1_change": 2.6411164921746887e-18,
+      "elapsed_seconds": 41.86503601074219
+    },
+    "gap_abstraction": {
+      "source": "results/kaggle/fscoco10_gap_abstraction_t4_download/metrics/per_image_metrics.csv",
+      "source_sha256": "14d367a96ec0b9bb6002710ad6bb6ad2d225db1b4dfe08f05faab837d0d58f70",
+      "script_sha256": "0887046aa79592f0dd75a1932106b0734e505ae4ab66022552ee0ee85c136c1d",
+      "output": "results/dissertation_audit_revision_20260831/gap_abstraction_metrics.csv",
+      "rows": 4000,
+      "sketches": 100,
+      "target_polarity": "light_on_dark",
+      "nonfinite_chamfer": 3,
+      "mean_edge_f1_change": -0.13565319430099582,
+      "elapsed_seconds": 80.6819589138031
+    },
+    "gap_causal": {
+      "source": "results/kaggle/fscoco10_gap_causal_t4_download/metrics_causal/per_image_metrics.csv",
+      "source_sha256": "a21b06a68915af8b203df0f6edde51deab4fa4622599f87e509da8feaeb97c68",
+      "script_sha256": "0887046aa79592f0dd75a1932106b0734e505ae4ab66022552ee0ee85c136c1d",
+      "output": "results/dissertation_audit_revision_20260831/gap_causal_metrics.csv",
+      "rows": 1800,
+      "sketches": 100,
+      "target_polarity": "light_on_dark",
+      "nonfinite_chamfer": 11,
+      "mean_edge_f1_change": -0.17245154655294243,
+      "elapsed_seconds": 36.34505772590637
+    },
+    "gap_calibration": {
+      "source": "results/kaggle/fscoco10_gap_causal_t4_download/metrics_calibration/per_image_metrics.csv",
+      "source_sha256": "7e8db59bd895af9b4a46e583f5c5005129b0c78d79e2d391b02fda2187f9013b",
+      "script_sha256": "0887046aa79592f0dd75a1932106b0734e505ae4ab66022552ee0ee85c136c1d",
+      "output": "results/dissertation_audit_revision_20260831/gap_calibration_metrics.csv",
+      "rows": 360,
+      "sketches": 30,
+      "target_polarity": "light_on_dark",
+      "nonfinite_chamfer": 0,
+      "mean_edge_f1_change": -0.07519578185028929,
+      "elapsed_seconds": 7.850414991378784
+    },
+    "rq_primary": {
+      "source": "results/research_question_experiments/metrics_primary/per_image_metrics.csv",
+      "source_sha256": "73b1cfae1fd82373e9d3c2ce4527b6894f2e69797f4c74fb74229fb4069d539e",
+      "script_sha256": "0887046aa79592f0dd75a1932106b0734e505ae4ab66022552ee0ee85c136c1d",
+      "output": "results/dissertation_audit_revision_20260831/rq_primary_metrics.csv",
+      "rows": 1200,
+      "sketches": 30,
+      "target_polarity": "light_on_dark",
+      "nonfinite_chamfer": 0,
+      "mean_edge_f1_change": -0.1325239489723973,
+      "elapsed_seconds": 27.06045913696289
+    },
+    "rq_conflict": {
+      "source": "results/research_question_experiments/metrics_conflicting_prompt/per_image_metrics.csv",
+      "source_sha256": "e39b026ea9e6583fa1eab03aca4503fbaacd5e01c9659b17962dad0951b57ad8",
+      "script_sha256": "0887046aa79592f0dd75a1932106b0734e505ae4ab66022552ee0ee85c136c1d",
+      "output": "results/dissertation_audit_revision_20260831/rq_conflict_metrics.csv",
+      "rows": 60,
+      "sketches": 30,
+      "target_polarity": "light_on_dark",
+      "nonfinite_chamfer": 0,
+      "mean_edge_f1_change": 0.038834739255931235,
+      "elapsed_seconds": 1.9632859230041504
+    },
+    "rq_remaining": {
+      "source": "results/research_question_experiments/metrics_remaining_ablation/per_image_metrics.csv",
+      "source_sha256": "789c9dca947cd97f4b832661d22c34da48232d1bca0392660246e66f86772039",
+      "script_sha256": "0887046aa79592f0dd75a1932106b0734e505ae4ab66022552ee0ee85c136c1d",
+      "output": "results/dissertation_audit_revision_20260831/rq_remaining_metrics.csv",
+      "rows": 1704,
+      "sketches": 60,
+      "target_polarity": "light_on_dark",
+      "nonfinite_chamfer": 0,
+      "mean_edge_f1_change": -0.008344815860619637,
+      "elapsed_seconds": 36.95811581611633
+    },
+    "rq_external": {
+      "source": "results/research_question_experiments/metrics_external/per_image_metrics.csv",
+      "source_sha256": "2f7789208af08602269dd4783ac610c02d27c19392ffa6ec2a8b23e79ff89ce1",
+      "script_sha256": "0887046aa79592f0dd75a1932106b0734e505ae4ab66022552ee0ee85c136c1d",
+      "output": "results/dissertation_audit_revision_20260831/rq_external_metrics.csv",
+      "rows": 240,
+      "sketches": 60,
+      "target_polarity": "light_on_dark",
+      "nonfinite_chamfer": 0,
+      "mean_edge_f1_change": 0.2945815760282043,
+      "elapsed_seconds": 5.006469964981079
+    },
+    "gap_transfer": {
+      "source": "results/fscoco10_baseline_ablations_download/strength_metrics/per_image_metrics.csv",
+      "source_sha256": "9c38e0aa1179ec8e2dd47d2a38e23d6887b436e6cb2db69167f252f82d517854",
+      "script_sha256": "0887046aa79592f0dd75a1932106b0734e505ae4ab66022552ee0ee85c136c1d",
+      "output": "results/dissertation_audit_revision_20260831/gap_transfer_metrics.csv",
+      "rows": 1200,
+      "sketches": 100,
+      "target_polarity": "light_on_dark",
+      "nonfinite_chamfer": 0,
+      "mean_edge_f1_change": -0.10048421589159617,
+      "elapsed_seconds": 25.615814208984375
+    }
+  }
+}

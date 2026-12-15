@@ -1,0 +1,14 @@
+{
+  "id": "sumukhvm2002/fscoco10-baseline-gap-causal-t4-v2",
+  "title": "FSCOCO10 Baseline Gap Causal T4 V2",
+  "code_file": "run_fscoco10_gap_causal.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["sumukhvm2002/fscoco10-gap-study-source", "sumukhvm2002/fscoco10-gap-study-code"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

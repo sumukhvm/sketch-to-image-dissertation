@@ -1,0 +1,36 @@
+{
+  "study": "fscoco10_baseline_gap_characterisation",
+  "dataset": "FS-COCO-10 frozen test split with train-only calibration split",
+  "methods": ["controlnet_sd15", "t2i_adapter"],
+  "abstraction": {
+    "test_samples": 100,
+    "conditions": ["sketch_only"],
+    "operations": ["regional_deletion", "fragmentation", "distortion"],
+    "severities": [0.0, 0.25, 0.5, 0.75, 1.0],
+    "seeds": [42],
+    "total_generations": 3000
+  },
+  "causal": {
+    "test_samples": 100,
+    "relations": ["matched", "shuffled", "absent"],
+    "seeds": [42, 142, 242],
+    "total_generations": 1800
+  },
+  "calibration": {
+    "split": "train",
+    "samples": "3 per category x 10 categories = 30",
+    "conditions": ["sketch_only", "sketch_text"],
+    "strengths": [0.4, 0.7, 1.0],
+    "total_generations": 720
+  },
+  "input_convention": {
+    "test_samples": 100,
+    "conventions": ["canonical", "inverted", "thin", "thick", "antialiased"],
+    "seeds": [42],
+    "total_generations": 1000
+  },
+  "total_generations": 6520,
+  "steps": 20,
+  "guidance_scale": 7.5,
+  "primary_metrics": ["edge_f1", "chamfer_px", "clip_image_similarity", "lpips_vs_ground_truth"]
+}
