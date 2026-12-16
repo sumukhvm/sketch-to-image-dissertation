@@ -12,7 +12,7 @@ Metrics:
   - CLIP score against the text prompt (when open_clip weights are available)
   - sketch-edge precision/recall/F1 and Chamfer distance
   - SSIM between sketch edges and generated image edges
-  - LPIPS against the proposed NMAP reference when available (optional)
+  - LPIPS against the selected baseline reference when available (optional)
   - no-reference quality proxies: sharpness, contrast, entropy, colorfulness
 """
 
@@ -33,7 +33,7 @@ from skimage.metrics import structural_similarity as ssim
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from evaluate_rap_metrics import (
+from image_metrics import (
     edge_alignment_metrics,
     image_quality_metrics,
     load_rgb,
@@ -404,7 +404,7 @@ def aggregate(rows, bootstrap_samples=1000, confidence=0.95, seed=42):
 
 
 def paired_comparisons(rows, reference_method, bootstrap_samples=2000, confidence=0.95, seed=42):
-    """Compare every method with the proposed method on matched cells.
+    """Compare every method with the reference method on matched cells.
 
     Deltas are oriented so positive always means the reference method is better.
     This avoids comparing independent confidence intervals when runs share the
@@ -553,8 +553,6 @@ def make_grid(root, output_path):
     labels = []
     records = []
     preferred = [
-        "proposed_nmap_stage_b",
-        "proposed_nmap_v4",
         "controlnet_sd15",
         "t2i_adapter",
         "sd15_img2img",
@@ -587,10 +585,10 @@ def make_grid(root, output_path):
 
 def main():
     parser = argparse.ArgumentParser(description="Evaluate multi-method comparison outputs.")
-    parser.add_argument("--runs-dir", default="results/method_comparison")
-    parser.add_argument("--output-dir", default="results/method_comparison_metrics")
-    parser.add_argument("--reference-method", default="proposed_nmap")
-    parser.add_argument("--bootstrap-samples", type=int, default=1000)
+    parser.add_argument("--runs-dir", default="results/benchmark/runs")
+    parser.add_argument("--output-dir", default="results/benchmark/metrics")
+    parser.add_argument("--reference-method", default="controlnet_sd15")
+    parser.add_argument("--bootstrap-samples", type=int, default=5000)
     parser.add_argument("--confidence", type=float, default=0.95)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--method", default=None, help="Evaluate only this method.")
@@ -623,6 +621,10 @@ def main():
     )
     args = parser.parse_args()
 
+    if args.runs_dir == "results/benchmark/runs":
+        manifest = Path(__file__).resolve().parents[1] / "data/fscoco_heldout_n100_seed2026/prompt_map.json"
+        args.dataset_manifest = args.dataset_manifest or [manifest]
+        args.prompt_map = args.prompt_map or [manifest]
     metadata_paths = discover_outputs(args.runs_dir)
     if args.method or args.family:
         selected = []

@@ -85,7 +85,7 @@ def main():
             record["note"] = f"requires at least {args.min_samples} paired samples"
             records.append(record)
             continue
-        with tempfile.TemporaryDirectory(prefix="nmap_fid_", dir=output) as temporary:
+        with tempfile.TemporaryDirectory(prefix="benchmark_fid_", dir=output) as temporary:
             temporary = Path(temporary)
             generated_dir = temporary / "generated"
             reference_dir = temporary / "reference"

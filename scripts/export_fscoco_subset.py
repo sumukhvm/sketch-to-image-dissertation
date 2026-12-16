@@ -19,7 +19,7 @@ from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from nuanced_abstraction_protocol import NuancedMultiDomainAbstractionProtocol
+from sketch_scoring import NuancedSketchAnalyzer
 
 
 BAD_CAPTION_FRAGMENTS = (
@@ -57,11 +57,6 @@ def valid_caption(text):
 
 def prompt_from_caption(caption):
     return f"{caption}, photorealistic, high quality photography"
-
-
-def abstraction_score(protocol, sketch):
-    score = protocol.score_sketch(sketch)
-    return float(score["metrics"]["estimated_abstraction"])
 
 
 def stratified_select(candidates, num_samples):
@@ -150,10 +145,7 @@ def main():
         split="train",
         cache_dir=str(cache_dir),
     )
-    protocol = NuancedMultiDomainAbstractionProtocol(
-        resolution=args.resolution,
-        default_seed=args.seed,
-    )
+    analyzer = NuancedSketchAnalyzer()
 
     population = [index for index in range(len(dataset)) if index not in excluded_indices]
     random.shuffle(population)
@@ -166,7 +158,7 @@ def main():
         if not valid_caption(caption):
             continue
         sketch = normalize_guide(row["guide"]).resize((args.resolution, args.resolution), Image.LANCZOS)
-        estimated = abstraction_score(protocol, sketch)
+        estimated = analyzer.abstraction_score(sketch, args.resolution)
         candidates.append(
             {
                 "dataset_index": int(dataset_index),

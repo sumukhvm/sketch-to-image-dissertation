@@ -21,15 +21,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_RUN = ROOT / "results" / "nmap_v4_fscoco_heldout_n100"
-DEFAULT_SCORES = (
-    ROOT
-    / "results"
-    / "trained_nmap_stage_b_fscoco_n100"
-    / "trained_nmap_stage_b_fscoco_n100"
-    / "abstraction_stratified"
-    / "abstraction_scores.csv"
-)
+DEFAULT_RUN = ROOT / "results" / "benchmark"
+DEFAULT_SCORES = ROOT / "results" / "dissertation_audit_revision_20260831" / "main_metrics.csv"
 DEFAULT_OUTPUT = ROOT / "results" / "baseline_dissertation_analysis"
 
 METHODS = ["controlnet_sd15", "t2i_adapter", "sd15_img2img", "instruct_pix2pix"]
@@ -120,7 +113,7 @@ def build_text_effects(frame: pd.DataFrame) -> pd.DataFrame:
 def load_inputs(run_root: Path, score_path: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
     metrics = pd.read_csv(run_root / "metrics" / "per_image_metrics.csv")
     metrics = metrics[(metrics["status"] == "ok") & metrics["method"].isin(METHODS)].copy()
-    scores = pd.read_csv(score_path).rename(columns={"abstraction_stratum": "abstraction_stratum_original"})
+    scores = pd.read_csv(score_path, usecols=["sketch", "abstraction_score"]).drop_duplicates()
     scores = scores.sort_values("abstraction_score").reset_index(drop=True)
     scores["abstraction_stratum"] = pd.qcut(
         scores["abstraction_score"], q=3, labels=["Low", "Medium", "High"]

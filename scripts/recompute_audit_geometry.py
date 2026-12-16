@@ -14,7 +14,7 @@ from PIL import Image
 import scipy
 import skimage
 
-from evaluate_rap_metrics import edge_alignment_metrics
+from image_metrics import edge_alignment_metrics
 from sketch_geometry import METRIC_VERSION, edge_ssim, infer_polarity
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -72,7 +72,7 @@ def main():
     manifest.setdefault("suites", {})
     script_hash = hashlib.sha256(b"".join(
         (ROOT / "scripts" / name).read_bytes() for name in
-        ["recompute_audit_geometry.py", "sketch_geometry.py", "evaluate_rap_metrics.py"])).hexdigest()
+        ["recompute_audit_geometry.py", "sketch_geometry.py", "image_metrics.py"])).hexdigest()
     for suite in args.suite or SOURCES:
         source = ROOT / SOURCES[suite]
         source_hash = hashlib.sha256(source.read_bytes()).hexdigest()

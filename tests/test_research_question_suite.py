@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import csv
 import importlib.util
 import json
 from pathlib import Path
@@ -16,12 +17,18 @@ SPEC.loader.exec_module(MODULE)
 
 
 def test_case_grid_has_no_duplicate_experimental_cells():
-    config = json.loads(
-        (ROOT / "results/kaggle/research_question_suite_source_upload/research_question_suite.json").read_text()
-    )
-    prompts = json.loads(
-        (ROOT / "results/kaggle/research_question_suite_source_upload/prompt_map.json").read_text()
-    )["prompts"]
+    results = ROOT / "results/dissertation_audit_revision_20260831/rq_primary_metrics.csv"
+    with results.open(newline="") as source:
+        rows = list(csv.DictReader(source))
+    config = {
+        "sample_ids": sorted({row["sketch"] for row in rows}),
+        "strengths": [0.4, 0.7, 1.0],
+        "abstraction_operations": ["distortion", "fragmentation", "regional_deletion"],
+        "abstraction_severities": [0.25, 0.5, 0.75],
+    }
+    manifest = ROOT / "data/fscoco_heldout_n100_seed2026/prompt_map.json"
+    prompts = json.loads(manifest.read_text())["prompts"]
+    assert len(config["sample_ids"]) == 30
     cases = MODULE.make_cases(config, prompts)
     assert len(cases) == 20 * len(config["sample_ids"])
     keys = {
@@ -32,6 +39,11 @@ def test_case_grid_has_no_duplicate_experimental_cells():
         for case in cases
     }
     assert len(keys) == len(cases)
+    assert keys == {
+        (r["suite"], r["sketch"], r["relation"], r["prompt_type"],
+         float(r["strength"]), r["perturbation"], float(r["severity"]))
+        for r in rows
+    }
 
 
 def test_perturbations_are_deterministic_and_nontrivial():

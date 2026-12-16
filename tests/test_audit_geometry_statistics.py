@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw, ImageOps
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from sketch_geometry import edge_ssim, stroke_mask
-from evaluate_rap_metrics import edge_alignment_metrics
+from image_metrics import edge_alignment_metrics
 from independent_statistics import paired_inference, holm
 
 

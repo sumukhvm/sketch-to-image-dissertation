@@ -50,3 +50,24 @@ def test_fscoco10_test_manifest_resolves_every_prompt():
     assert len(prompts) == 100
     assert set(prompts) == {item["stem"] for item in data["items"]}
     assert all("photorealistic" in prompt.lower() for prompt in prompts.values())
+
+
+def test_published_benchmark_defaults():
+    args = MODULE.parse_args([])
+    assert args.methods == ["controlnet_sd15", "t2i_adapter", "sd15_img2img", "instruct_pix2pix"]
+    assert args.conditions == ["sketch_only", "sketch_text"]
+    assert args.controlnet_model == "sd15_scribble"
+    assert (args.steps, args.size, args.guidance) == (20, 512, 7.5)
+
+
+def test_benchmark_uses_separate_paired_seed_directories(monkeypatch):
+    prompts = MODULE.load_prompt_map(MODULE.BENCHMARK_DATA / "prompt_map.json")
+    paths = [Path(stem + ".png") for stem in prompts]
+    args = MODULE.parse_args([])
+    calls = []
+    monkeypatch.setattr(MODULE, "collect_sketches", lambda *_: paths)
+    monkeypatch.setattr(MODULE, "parse_args", lambda: args)
+    monkeypatch.setattr(MODULE, "run_seed",
+                        lambda options, inputs, captions, out: calls.append((options.seed, out.name)))
+    MODULE.main()
+    assert calls == [(42, "seed_000042"), (142, "seed_000142"), (242, "seed_000242")]

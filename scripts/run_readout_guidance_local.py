@@ -31,7 +31,7 @@ READOUT_ROOT = REPO_ROOT / "external" / "readout_guidance"
 sys.path.insert(0, str(SCRIPT_DIR))
 sys.path.insert(0, str(READOUT_ROOT))
 
-from run_rap_generation import DEFAULT_PROMPTS, load_sketch
+from sketch_inputs import DEFAULT_PROMPTS, load_sketch
 
 
 GENERIC_PROMPT = "a high quality photorealistic image"
